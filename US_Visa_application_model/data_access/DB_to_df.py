@@ -1,6 +1,6 @@
-from us_visa.configuration.mongo_db_connection import MongoDBClient
-from us_visa.constants import DATABASE_NAME
-from us_visa.exception import USvisaException
+from US_Visa_application_model.configuration.mongo_db_connection import MongoDBClient
+from US_Visa_application_model.constants import DATABASE_NAME
+from US_Visa_application_model.exception import USvisaException
 import pandas as pd
 import sys
 from typing import Optional

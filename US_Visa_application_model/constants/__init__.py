@@ -8,7 +8,7 @@ COLLECTION_NAME = "visa_data"
 
 MONGODB_URL_KEY = "MONGODB_URL"
 
-PIPELINE_NAME: str = "us_visa"
+PIPELINE_NAME: str = "US_Visa_application_model"
 ARTIFACT_DIR: str = "artifact"
 
 
