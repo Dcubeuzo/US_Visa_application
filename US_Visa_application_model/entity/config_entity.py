@@ -1,5 +1,5 @@
 import os 
-from constants import *
+from US_Visa_application_model.constants import *
 from dataclasses import dataclass
 from datetime import datetime
 

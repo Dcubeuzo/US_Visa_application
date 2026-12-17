@@ -1,11 +1,11 @@
 import sys
-from US_VISA_APPLICATION_MODEL.exception import USvisaException
-from US_VISA_APPLICATION_MODEL.logger import logging
-from US_VISA_APPLICATION_MODEL.compononents.data_ingestion import DataIngestion
+from US_Visa_application_model.exception import USvisaException
+from US_Visa_application_model.logger import logging
+from US_Visa_application_model.components.data_ingestion import DataIngestion
 
-from US_VISA_APPLICATION_MODEL.entity.config_entity import DataIngestionConfig
+from US_Visa_application_model.entity.config_entity import DataIngestionConfig
 
-from US_VISA_APPLICATION_MODEL.entity.artifact_entity import DataIngestionArtifact 
+from US_Visa_application_model.entity.artifact_entity import DataIngestionArtifact 
 
 class TrainingPipeline:
     def __init__(self):
