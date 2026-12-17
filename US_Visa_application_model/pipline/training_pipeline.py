@@ -10,6 +10,7 @@ from US_Visa_application_model.entity.artifact_entity import DataIngestionArtifa
 class TrainingPipeline:
     def __init__(self):
         self.data_ingestion_config = DataIngestionConfig()
+        
 
     def start_data_ingestion(self) -> DataIngestionArtifact:
         """
@@ -22,7 +23,7 @@ class TrainingPipeline:
             logging.info("Starting data ingestion process")
             logging.info("Getting the data from mongodb")
             data_ingestion = DataIngestion(data_ingestion_config=self.data_ingestion_config)
-            data_ingestion_artifact = data_ingestion.initiate_data_ingestion()
+            data_ingestion_artifact = DataIngestion.initiate_data_ingestion()
             logging.info("Data ingestion process completed successfully")
             return data_ingestion_artifact
         except Exception as e:

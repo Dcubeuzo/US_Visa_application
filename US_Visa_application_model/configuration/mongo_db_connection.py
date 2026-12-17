@@ -1,5 +1,5 @@
 import os
-from constants import DATABASE_NAME, MONGODB_URL_KEY
+from US_Visa_application_model.constants import DATABASE_NAME, MONGODB_URL_KEY
 import pymongo
 import certifi
 
