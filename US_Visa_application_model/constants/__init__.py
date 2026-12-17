@@ -1,11 +1,12 @@
 import os
 from datetime import date
+#from US_Visa_application_model.configuration.mongo_db_connection import 
 
 DATABASE_NAME = "US_VISA"
 
 COLLECTION_NAME = "visa_data"
 
-MONGODB_URL_KEY = MONGODB_URL
+MONGODB_URL_KEY = "MONGODB_URL"
 
 PIPELINE_NAME: str = "us_visa"
 ARTIFACT_DIR: str = "artifact"
